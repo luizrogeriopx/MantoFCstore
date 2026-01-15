@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css" />
+    <title>Manto F.C Store</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <h1>Manto F.C Store</h1>
+        </div>
+        <div class="search-container">
+            <input type="text" placeholder="Buscar Manto..." class="search-input" />
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        <div class="cart-icon">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="cart-badge">0</span>
+        </div>
+    </header>
+
+    <div class="categories-container">
+        <nav class="categories-bar">
+            <button class="category-btn active" data-category="all"><i class="fa-solid fa-border-all"></i>
+                Todos</button>
+            <button class="category-btn" data-category="palmeiras">Palmeiras</button>
+            <button class="category-btn" data-category="flamengo">Flamengo</button>
+            <button class="category-btn" data-category="corinthians">Corinthians</button>
+            <button class="category-btn" data-category="sao-paulo">São Paulo</button>
+            <button class="category-btn" data-category="goias">Goiás</button>
+            <button class="category-btn" data-category="vila-nova">Vila Nova</button>
+            <button class="category-btn" data-category="brasil">Brasil</button>
+        </nav>
+    </div>
+
+    <main class="products">
+        <div class="products-container"></div>
+    </main>
+
+    <div class="cart-overlay"></div>
+    <aside class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Meu Carrinho <i class="fa-solid fa-cart-shopping"></i></h3>
+            <button class="close-cart-btn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="cart-body"></div>
+        <div class="cart-footer">
+            <div class="options-toggle">
+                <button class="delivery-btn active" data-option="delivery">Entrega</button>
+                <button class="delivery-btn" data-option="pickup">Retirada</button>
+            </div>
+            <div id="delivery-form-container"></div>
+            <div class="cart-summary">
+                <div class="summary-line"><span>Total</span><span id="cart-total">R$ 0,00</span></div>
+            </div>
+            <button id="finish-order-btn" class="finish-order-btn" disabled>
+                <i class="fa-brands fa-whatsapp"></i> Finalizar Pedido
+            </button>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+
+<footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-col">
+            <div class="footer-logo">
+                <h2>Manto F.C Store</h2>
+            </div>
+            <p>Torcedor de verdade veste o manto!.</p>
+            <div class="social-links">
+                <a href="https://instagram.com/manto_fc_store" target="_blank"><i
+                        class="fa-brands fa-instagram"></i></a>
+                <a href="https://facebook.com/manto_fc_store" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://tiktok.com/@manto_fc_store" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h3>Navegação</h3>
+            <ul>
+                <li><a href="https://mantofcstore.com.br">Início</a></li>
+                <li><a href="https://wa.me/556293275790" target="_blank">Contato</a></li>
+                <li><a href="https://mantofcstore.com.br/politica" target="_blank">Politica de Troca</a></li>
+                <li><a href="https://mantofcstore.com.br/privacidade" target="_blank">Privacidade</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Suporte</h3>
+            <ul>
+                <li>Fone: (62) 9 9327-5790</li>
+                <li><a href="https://wa.me/556293275790" target="_blank">WhatsApp</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Pagamento</h3>
+            <div class="payment-methods">
+                <i class="fa-brands fa-pix"></i>
+                <i class="fa-brands fa-cc-visa"></i>
+                <i class="fa-brands fa-cc-mastercard"></i>
+                <i class="fa-solid fa-barcode"></i>
+            </div>
+            <p class="safe-buy"><i class="fa-solid fa-shield-halved"></i> Compra 100% Segura</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Manto F.C Store. Todos os direitos reservados. Desenvolvido por <a
+                href="https://wa.me/556293275790" target="_blank">Trinity Digital.</a></p>
+    </div>
+</footer>
+
+</html>
